@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="medicine">Medicine Taking</string>
+    <string name="recording">Medicine Taking Records</string>
+    <string name="prepostcheck">Pre/Post Check</string>
+    <string name="Inventory">Inventory</string>
+    <string name="motivation">Badges !</string>
+    <string name="techhelper">Technique Helper</string>
+    <string name="medicinetype">Medicine Logging</string>
+    <string name="controller">Controller</string>
+    <string name="rescue">Rescue</string>
+    <string name="dose">Enter Dose Amount</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
